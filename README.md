@@ -20,7 +20,7 @@ You will learn:
 - How planning and reasoning work in agent systems
 - How memory and retrieval improve agents
 - How multi-agent collaboration works
-- How to evaluate, secure, and deploy AI agents
+- How to evaluate, secure, and deploy reliable AI agents
 
 The goal is simple: **learn Agentic AI step by step with explanations, examples, notebooks, and practical projects**.
 
@@ -136,6 +136,7 @@ agentic-ai/
 | 1 | Introduction to Agentic AI | --- | --- | --- |
 | 2 | Agentic AI vs Chatbots | --- | --- | --- |
 | 3 | LLMs, Prompts, and Instructions | --- | --- | --- |
+| 3 | Prompt Engineering, Context Engineering, and Harness Engineering | --- | --- | --- |
 | 4 | Reasoning and Planning in AI Agents | --- | --- | --- |
 | 5 | Agent Loop: Think, Act, Observe | --- | --- | --- |
 | 6 | Environment, State, Action, and Reward | --- | --- | --- |
@@ -338,7 +339,8 @@ agentic-ai/
 | 2 | [DSwithBappy](https://www.youtube.com/@dswithbappy/playlists)| Learning path for AI and LLM development | Pending |
 | 3 | [IBM Technology](https://www.youtube.com/@IBMTechnology/playlists)| Learning path for AI and LLM development | Pending |
 | 4 | [learningcurve](https://www.youtube.com/@learningcurveai)| Learning path for AI and LLM development | Pending |
-| 4 | [Agentic Eval Workshop ](https://www.youtube.com/playlist?list=PLo2EIpI_JMQvQZm-kVlz4wY1vWF0LBcf5)| Learning path for AI and LLM development | Pending |
+| 5 | [Agentic Eval Workshop ](https://www.youtube.com/playlist?list=PLo2EIpI_JMQvQZm-kVlz4wY1vWF0LBcf5)| Learning path for AI and LLM development | Pending |
+| 6 | [Prompt vs context vs Harness Engineering](https://www.youtube.com/watch?v=rAKtSB3c1AQ)| How to develop and deploy Reliable AI Agent with Harness Engineering? | Pending |
 
 
 </details>
